@@ -1,0 +1,56 @@
+﻿
+Running Gradle task 'assembleRelease'...                        
+flutter : 
+At line:1 char:1
++ flutter build apk > my_build_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app_links:compileReleaseJavaWithJavac'.
+> Could not resolve all files for configuration ':app_links:androidJdkImage'.
+   > Failed to transform core-for-system-modules.jar to match attributes {artifactType=_internal_android_jdk_image, 
+org.gradle.libraryelements=jar, org.gradle.usage=java-runtime}.
+      > Execution failed for JdkImageTransform: C:\Users\MY 
+PC\AppData\Local\Android\Sdk\platforms\android-35\core-for-system-modules.jar.
+         > Error while executing process C:\Program Files\Android\Android Studio\jbr\bin\jlink.exe with arguments 
+{--module-path C:\Users\MY 
+PC\.gradle\caches\transforms-3\16de758a553a46505592f6de1c14ce74\transformed\output\temp\jmod --add-modules java.base 
+--output C:\Users\MY PC\.gradle\caches\transforms-3\16de758a553a46505592f6de1c14ce74\transformed\output\jdkImage 
+--disable-plugin system-modules}
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 14s
+Running Gradle task 'assembleRelease'...                           15.0s
+
+ÔöîÔöÇ Flutter Fix ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÉ
+Ôöé [!] This is likely due to a known bug in Android Gradle Plugin (AGP) versions less than 8.2.1,   Ôöé
+Ôöé when                                                                                             Ôöé
+Ôöé   1. setting a value for SourceCompatibility and                                                 Ôöé
+Ôöé   2. using Java 21 or above.                                                                     Ôöé
+Ôöé To fix this error, please upgrade your AGP version to at least 8.2.1. The version of AGP that    Ôöé
+Ôöé your project uses is likely defined in:                                                          Ôöé
+Ôöé C:\Users\MY                                                                                      Ôöé
+Ôöé PC\Downloads\stitch_prd_fixit_on_demand_service_app\stitch_prd_fixit_on_demand_service_app\beres Ôöé
+Ôöé now_app\android\settings.gradle,                                                                 Ôöé
+Ôöé in the 'plugins' closure (by the number following "com.android.application").                    Ôöé
+Ôöé  Alternatively, if your project was created with an older version of the templates, it is likely Ôöé
+Ôöé in the buildscript.dependencies closure of the top-level build.gradle:                           Ôöé
+Ôöé C:\Users\MY                                                                                      Ôöé
+Ôöé PC\Downloads\stitch_prd_fixit_on_demand_service_app\stitch_prd_fixit_on_demand_service_app\beres Ôöé
+Ôöé now_app\android\build.gradle,                                                                    Ôöé
+Ôöé as the number following "com.android.tools.build:gradle:".                                       Ôöé
+Ôöé                                                                                                  Ôöé
+Ôöé For more information, see:                                                                       Ôöé
+Ôöé https://issuetracker.google.com/issues/294137077                                                 Ôöé
+Ôöé https://github.com/flutter/flutter/issues/156304                                                 Ôöé
+ÔööÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÿ
+Gradle task assembleRelease failed with exit code 1

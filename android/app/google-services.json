@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "761267171239",
+    "project_id": "beresnow-app-v1-01f1",
+    "storage_bucket": "beresnow-app-v1-01f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761267171239:android:b89f0e4c14f3fdbb575082",
+        "android_client_info": {
+          "package_name": "com.example.beresnow_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "761267171239-sfd5laea9338mmg9shgfcc81cf9q9g82.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.beresnow_app",
+            "certificate_hash": "5ad5723252cad3b2e7e689bfc6766e9be5ed6bec"
+          }
+        },
+        {
+          "client_id": "761267171239-ifoo20b2ape8bdv1h2uoevur79jpp6k7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUA2Y9CC8FPq0v9S7LkLWN9X9xsNf8PVE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "761267171239-ifoo20b2ape8bdv1h2uoevur79jpp6k7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "761267171239-j4c71tpnlimauum0ehuaokp0023nq86o.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.beresnowApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

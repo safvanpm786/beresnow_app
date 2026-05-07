@@ -1,0 +1,33 @@
+{
+  "auth": {
+    "providers": {
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "BeresNow App",
+        "supportEmail": "safvanpm586@gmail.com"
+      }
+    }
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "beresnow-app-v1-01f1",
+          "appId": "1:761267171239:android:b89f0e4c14f3fdbb575082",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "beresnow-app-v1-01f1",
+          "configurations": {
+            "android": "1:761267171239:android:b89f0e4c14f3fdbb575082",
+            "ios": "1:761267171239:ios:1025fb435c62d2ac575082",
+            "macos": "1:761267171239:ios:1025fb435c62d2ac575082",
+            "web": "1:761267171239:web:1501d3d28ccab4e1575082",
+            "windows": "1:761267171239:web:4027497c3a84dcce575082"
+          }
+        }
+      }
+    }
+  }
+}

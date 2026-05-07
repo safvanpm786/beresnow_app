@@ -1,0 +1,21 @@
+﻿Analyzing beresnow_app...                                       
+
+  error - Undefined name 'Supabase' - lib\main.dart:26:9 - undefined_identifier
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\complete_profile_screen.dart:159:54 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\customer_home_screen.dart:85:27 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\customer_home_screen.dart:86:34 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\customer_home_screen.dart:97:36 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer_home_screen.dart:215:55 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer_home_screen.dart:328:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer_home_screen.dart:353:62 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer_home_screen.dart:583:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer_home_screen.dart:590:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\customer_home_screen.dart:610:64 - deprecated_member_use
+  error - The name 'FirebaseAuthException' isn't a type and can't be used in an on-catch clause - lib\screens\login_screen.dart:87:10 - non_type_in_catch_clause
+  error - Undefined class 'UserCredential' - lib\screens\login_screen.dart:107:34 - undefined_class
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\login_screen.dart:331:50 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\login_screen.dart:362:50 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\pro_registration_screen.dart:230:54 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps, guarded by an unrelated 'mounted' check - lib\screens\pro_registration_screen.dart:234:44 - use_build_context_synchronously
+warning - The operand can't be 'null', so the condition is always 'false' - lib\services\firebase_auth_service.dart:59:22 - unnecessary_null_comparison
+
